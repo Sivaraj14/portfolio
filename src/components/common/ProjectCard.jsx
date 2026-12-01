@@ -4,7 +4,7 @@ import { FaGithub } from "react-icons/fa";
 function ProjectCard({ project }) {
   const hasGithub = project.github && project.github !== "#";
   return (
-    <article className={`project-card${project.id === 3 ? " project-card--portfolio" : ""}`}>
+    <article className="project-card">
       <div className="project-top">
         <span className="project-icon-wrap"><FolderKanban className="card-icon" size={20} /></span>
         <div className="project-links">

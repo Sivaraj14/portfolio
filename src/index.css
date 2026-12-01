@@ -130,7 +130,6 @@ section { scroll-margin-top: 92px; }
 .project-card h3 { margin: 0; font-size: 18px; font-weight: 600; letter-spacing: -.025em; }
 .project-description { flex: 1; margin: 12px 0 21px; color: var(--muted); font-size: 13px; line-height: 1.75; }
 .project-card .tag-list { padding-top: 16px; border-top: 1px solid var(--line); }
-.project-card--portfolio .tag-list { transform: translateY(-48px); }
 .timeline { display: grid; gap: 13px; }
 .experience-card { padding: 23px 25px; transition: border-color var(--ease); }
 .experience-card:hover { border-color: #46563c; }
